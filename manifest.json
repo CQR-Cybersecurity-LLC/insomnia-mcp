@@ -12,11 +12,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/vulnz/insomnia-mcp"
+    "url": "https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp"
   },
   "homepage": "https://mcp.insom.ai",
   "documentation": "https://mcp.insom.ai/docs",
-  "support": "https://github.com/vulnz/insomnia-mcp/issues",
+  "support": "https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp/issues",
   "icon": "assets/icon-512.png",
   "license": "MIT",
   "keywords": [

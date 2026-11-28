@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.vulnz/insomnia-mcp",
+  "name": "io.github.CQR-Cybersecurity-LLC/insomnia-mcp",
   "title": "Insomnia Offensive Security & SAST MCP Server",
   "description": "Offensive security, SAST/SCA, secret validation, OSINT, CVE & web/network DAST MCP (160 tools).",
   "version": "3.7.0",
@@ -15,7 +15,7 @@
     }
   ],
   "repository": {
-    "url": "https://github.com/vulnz/insomnia-mcp",
+    "url": "https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp",
     "source": "github"
   },
   "packages": [

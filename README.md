@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://registry.modelcontextprotocol.io/"><img src="https://img.shields.io/badge/MCP-Official_Registry-7c3aed?style=flat-square" alt="Official MCP Registry"></a>
-  <a href="https://glama.ai/mcp/servers/vulnz/insomnia-mcp"><img src="https://glama.ai/mcp/servers/vulnz/insomnia-mcp/badges/score.svg" alt="Glama MCP Score"></a>
+  <a href="https://glama.ai/mcp/servers/CQR-Cybersecurity-LLC/insomnia-mcp"><img src="https://glama.ai/mcp/servers/CQR-Cybersecurity-LLC/insomnia-mcp/badges/score.svg" alt="Glama MCP Score"></a>
   <a href="https://www.npmjs.com/package/@insom-ai/mcp-server"><img src="https://img.shields.io/npm/v/@insom-ai/mcp-server?style=flat-square&label=npm" alt="npm version"></a>
   <a href="https://pypi.org/project/insomnia-mcp/"><img src="https://img.shields.io/pypi/v/insomnia-mcp?style=flat-square&label=PyPI" alt="PyPI version"></a>
   <a href="https://mcp.insom.ai/tools"><img src="https://img.shields.io/badge/MCP_Tools-159-16a34a?style=flat-square" alt="159 Tools"></a>
@@ -124,7 +124,7 @@ claude mcp add --transport http insomnia https://mcp.insom.ai/mcp \
   --header "Authorization: Bearer YOUR_INSOMNIA_API_KEY"
 
 # Or install as a Claude Code Plugin (MCP Server + Security Agent Skill):
-/plugin marketplace add vulnz/insomnia-mcp
+/plugin marketplace add CQR-Cybersecurity-LLC/insomnia-mcp
 /plugin install insomnia-security@insomnia-mcp
 ```
 
@@ -189,7 +189,7 @@ Click the **[Install in Cursor](https://cursor.com/en/install-mcp?name=insomnia&
 
 - **Windsurf (`~/.codeium/windsurf/mcp_config.json`):** `serverUrl: "https://mcp.insom.ai/mcp"` with `Authorization: Bearer YOUR_INSOMNIA_API_KEY`.
 - **uvx / Python Parallel Bridge:** `command: "uvx"`, `args: ["insomnia-mcp"]`, `env: { "INSOMNIA_API_KEY": "..." }`.
-- **Docker Container:** `docker run -i --rm -e INSOMNIA_API_KEY dominators/insomnia-mcp:3.7.0` (or `ghcr.io/vulnz/insomnia-mcp:3.7.0`).
+- **Docker Container:** `docker run -i --rm -e INSOMNIA_API_KEY dominators/insomnia-mcp:3.7.0` (or `ghcr.io/cqr-cybersecurity-llc/insomnia-mcp:3.7.0`).
 - **JetBrains / Zed / n8n:** Configure `https://mcp.insom.ai/mcp` (Streamable HTTP) or `npx -y @insom-ai/mcp-server` (stdio).
 
 ---

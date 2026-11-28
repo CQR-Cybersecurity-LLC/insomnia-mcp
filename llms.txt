@@ -20,7 +20,7 @@
 - npm (npx): `@insom-ai/mcp-server`
 - PyPI (uvx / pip): `insomnia-mcp`
 - Docker (OCI): `docker.io/dominators/insomnia-mcp:3.7.0`
-- Claude Code Plugin: `/plugin marketplace add vulnz/insomnia-mcp`
+- Claude Code Plugin: `/plugin marketplace add CQR-Cybersecurity-LLC/insomnia-mcp`
 
 ## Authentication
 

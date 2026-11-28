@@ -51,12 +51,12 @@ jobs:
           registry: ghcr.io
           username: ${{ github.actor }}
           password: ${{ secrets.GITHUB_TOKEN }}
-      - name: Build & Push OCI Bridge Image to ghcr.io/vulnz/insomnia-mcp
+      - name: Build & Push OCI Bridge Image to ghcr.io/cqr-cybersecurity-llc/insomnia-mcp
         run: |
           VERSION=$(node -p "require('./package.json').version")
-          docker build -t ghcr.io/vulnz/insomnia-mcp:"$VERSION" -t ghcr.io/vulnz/insomnia-mcp:latest .
-          docker push ghcr.io/vulnz/insomnia-mcp:"$VERSION"
-          docker push ghcr.io/vulnz/insomnia-mcp:latest
+          docker build -t ghcr.io/cqr-cybersecurity-llc/insomnia-mcp:"$VERSION" -t ghcr.io/cqr-cybersecurity-llc/insomnia-mcp:latest .
+          docker push ghcr.io/cqr-cybersecurity-llc/insomnia-mcp:"$VERSION"
+          docker push ghcr.io/cqr-cybersecurity-llc/insomnia-mcp:latest
       - name: Publish to Official MCP Registry via GitHub OIDC
         run: |
           curl -fsSL https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz | tar -xz

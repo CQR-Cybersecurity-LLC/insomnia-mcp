@@ -1,0 +1,27 @@
+{
+  "name": "insomnia-security",
+  "version": "3.7.0",
+  "description": "160 native offensive security, SAST/taint, live secret validation, Web DAST, OSINT, 21,100+ 1-Day CVE verification, and 29-protocol network auditing MCP tools + guided security workflows.",
+  "author": {
+    "name": "CQR Cybersecurity LLC",
+    "email": "red@cqr.company",
+    "url": "https://insom.ai"
+  },
+  "homepage": "https://mcp.insom.ai",
+  "repository": "https://github.com/vulnz/insomnia-mcp",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "sast",
+    "dast",
+    "pentesting",
+    "cybersecurity",
+    "appsec",
+    "devsecops",
+    "osint",
+    "cve",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

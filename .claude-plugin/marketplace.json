@@ -1,0 +1,33 @@
+{
+  "name": "insomnia-mcp",
+  "owner": {
+    "name": "CQR Cybersecurity LLC",
+    "email": "red@cqr.company",
+    "url": "https://insom.ai"
+  },
+  "metadata": {
+    "description": "Official Insomnia Offensive Security, SAST/SCA & Pentesting MCP Plugin Marketplace (160 tools).",
+    "version": "3.7.0",
+    "homepage": "https://mcp.insom.ai"
+  },
+  "plugins": [
+    {
+      "name": "insomnia-security",
+      "source": "./",
+      "description": "All-in-one offensive security, SAST/taint, live secret validation, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration, and Cloud/AD auditing MCP plugin (160 tools).",
+      "version": "3.7.0",
+      "category": "security",
+      "homepage": "https://mcp.insom.ai",
+      "keywords": [
+        "security",
+        "sast",
+        "dast",
+        "pentesting",
+        "osint",
+        "cve",
+        "secrets",
+        "devsecops"
+      ]
+    }
+  ]
+}

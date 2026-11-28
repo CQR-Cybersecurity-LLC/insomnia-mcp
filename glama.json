@@ -1,0 +1,17 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "vulnz"
+  ],
+  "name": "Insomnia Offensive Security & SAST MCP Server",
+  "description": "All-in-one offensive cybersecurity, multi-language SAST/taint analysis, live secret validation, SCA/SBOM, OSINT, 21,100+ 1-Day CVE verification, Web DAST, 29-protocol enumeration, and Active Directory auditing MCP server (160 tools).",
+  "homepage": "https://mcp.insom.ai",
+  "documentation": "https://mcp.insom.ai/docs",
+  "pricing": "https://mcp.insom.ai/pricing",
+  "categories": [
+    "security",
+    "developer-tools",
+    "code-analysis",
+    "pentesting"
+  ]
+}

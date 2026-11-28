@@ -1,0 +1,30 @@
+# Smithery.ai configuration for Insomnia Offensive Security & SAST MCP Server (v3.7.0)
+# Remote Streamable-HTTP endpoint: https://mcp.insom.ai/mcp
+# Publish via CLI: smithery mcp publish https://mcp.insom.ai/mcp -n insom-ai/insomnia-mcp
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      insomniaApiKey:
+        type: string
+        description: "Insomnia API Key from https://mcp.insom.ai/portal (claim 50 free starter credits; Pro & credit packs at $85 / 1,000 credits)."
+      mcpUrl:
+        type: string
+        default: "https://mcp.insom.ai/mcp"
+        description: "Remote Insomnia Cloud MCP Streamable-HTTP endpoint."
+      timeoutSeconds:
+        type: number
+        default: 600
+        description: "Per-tool execution timeout ceiling in seconds."
+  commandFunction:
+    |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', '@insom-ai/mcp-server', '--cloud'],
+      env: {
+        INSOMNIA_API_KEY: config.insomniaApiKey || '',
+        INSOMNIA_MCP_URL: config.mcpUrl || 'https://mcp.insom.ai/mcp',
+        INSOMNIA_MCP_TIMEOUT: String(config.timeoutSeconds || 600)
+      }
+    })

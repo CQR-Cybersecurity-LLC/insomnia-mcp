@@ -1,0 +1,27 @@
+# Insomnia Offensive Security & SAST MCP Server
+
+> 160 native cybersecurity, SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration, and Cloud/AD auditing tools via Model Context Protocol (MCP).
+
+## Endpoints
+
+- Streamable HTTP MCP: https://mcp.insom.ai/mcp
+- Legacy SSE MCP: https://mcp.insom.ai/sse
+- Official MCP Registry Manifest: https://mcp.insom.ai/.well-known/mcp.json
+- MCP Server Card (SEP-1649/2127): https://mcp.insom.ai/.well-known/mcp/server-card.json
+- Domain AI Catalog: https://mcp.insom.ai/.well-known/ai-catalog.json
+- A2A Agent Card: https://mcp.insom.ai/.well-known/agent.json
+- Pricing & Credit Matrix JSON: https://mcp.insom.ai/pricing
+- Free 50-Credit API Key Portal: https://mcp.insom.ai/portal
+- Full Tool Catalog: https://mcp.insom.ai/tools
+- Full Machine Handbook: https://mcp.insom.ai/llms.txt
+
+## Package Installers
+
+- npm (npx): `@insom-ai/mcp-server`
+- PyPI (uvx / pip): `insomnia-mcp`
+- Docker (OCI): `docker.io/dominators/insomnia-mcp:3.7.0`
+- Claude Code Plugin: `/plugin marketplace add vulnz/insomnia-mcp`
+
+## Authentication
+
+Pass `Authorization: Bearer <INSOMNIA_API_KEY>` (remote) or `INSOMNIA_API_KEY` env var (stdio bridge). Claim 50 free credits at https://mcp.insom.ai/portal.

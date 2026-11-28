@@ -1,0 +1,52 @@
+{
+  "name": "@insom-ai/mcp-server",
+  "version": "3.7.0",
+  "description": "Insomnia Offensive Security, SAST/SCA & Pentesting MCP Server (160 tools for Claude, Cursor, VS Code, Windsurf, Cline & AI Agents)",
+  "mcpName": "io.github.vulnz/insomnia-mcp",
+  "main": "src/index.js",
+  "bin": {
+    "insomnia-mcp": "./src/index.js"
+  },
+  "files": [
+    "src/index.js",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "security",
+    "cybersecurity",
+    "pentesting",
+    "appsec",
+    "sast",
+    "dast",
+    "sca",
+    "sbom",
+    "secrets",
+    "osint",
+    "cve",
+    "devsecops",
+    "claude",
+    "cursor",
+    "vscode",
+    "cline",
+    "ai-agents"
+  ],
+  "homepage": "https://mcp.insom.ai",
+  "bugs": {
+    "url": "https://github.com/vulnz/insomnia-mcp/issues",
+    "email": "red@cqr.company"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vulnz/insomnia-mcp.git"
+  },
+  "author": "Bogdan Barchuk / CQR Cybersecurity LLC <red@cqr.company>",
+  "license": "MIT"
+}

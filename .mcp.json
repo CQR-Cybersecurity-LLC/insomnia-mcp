@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "insomnia": {
+      "type": "http",
+      "url": "https://mcp.insom.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${INSOMNIA_API_KEY}"
+      }
+    }
+  }
+}

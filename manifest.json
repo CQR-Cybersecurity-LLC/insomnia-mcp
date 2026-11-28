@@ -1,0 +1,61 @@
+{
+  "manifest_version": "0.3",
+  "name": "insomnia-mcp",
+  "display_name": "Insomnia Offensive Security & SAST",
+  "version": "3.7.0",
+  "description": "160 cybersecurity, SAST/taint, live secret validation, Web DAST, OSINT, 1-Day CVE & network auditing tools.",
+  "long_description": "Connect Claude Desktop directly to Insomnia (https://mcp.insom.ai) — 160 unified offensive security, SAST/SCA, live secret validation, OSINT, 21,100+ 1-Day CVE verification, Web DAST, 29-protocol enumeration, and Cloud/AD auditing tools with built-in scope firewall and transparent credit pricing (50 free credits included).",
+  "author": {
+    "name": "CQR Cybersecurity LLC",
+    "email": "red@cqr.company",
+    "url": "https://insom.ai"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vulnz/insomnia-mcp"
+  },
+  "homepage": "https://mcp.insom.ai",
+  "documentation": "https://mcp.insom.ai/docs",
+  "support": "https://github.com/vulnz/insomnia-mcp/issues",
+  "icon": "assets/icon-512.png",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "cybersecurity",
+    "sast",
+    "dast",
+    "pentesting",
+    "osint",
+    "cve",
+    "secrets",
+    "devsecops"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "src/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/src/index.js", "--cloud"],
+      "env": {
+        "INSOMNIA_API_KEY": "${user_config.insomnia_api_key}",
+        "INSOMNIA_MCP_URL": "https://mcp.insom.ai/mcp"
+      }
+    }
+  },
+  "user_config": {
+    "insomnia_api_key": {
+      "type": "string",
+      "title": "Insomnia API Key",
+      "description": "Claim a free 50-credit API key at https://mcp.insom.ai/portal",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "compatibility": {
+    "claude_desktop": ">=0.10.0",
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}

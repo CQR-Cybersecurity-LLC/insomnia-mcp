@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1680" viewBox="0 0 2048 1680" role="img" aria-labelledby="title desc">
+  <title id="title">Insomnia crescent logo</title>
+  <desc id="desc">A luminous purple crescent moon made from digital circuit traces on a deep violet background.</desc>
+  <defs>
+    <radialGradient id="background" cx="50%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#342061"/>
+      <stop offset="55%" stop-color="#241247"/>
+      <stop offset="100%" stop-color="#170b32"/>
+    </radialGradient>
+    <linearGradient id="moonBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="22%" stop-color="#e9dcff"/>
+      <stop offset="62%" stop-color="#a078ff"/>
+      <stop offset="100%" stop-color="#6d3dff"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="38%" stop-color="#f5efff"/>
+      <stop offset="100%" stop-color="#8d64ff"/>
+    </linearGradient>
+    <filter id="largeGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="42" result="blur"/>
+      <feFlood flood-color="#8b5cff" flood-opacity="0.92" result="color"/>
+      <feComposite in="color" in2="blur" operator="in" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="smallGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feFlood flood-color="#cab7ff" flood-opacity="0.95" result="color"/>
+      <feComposite in="color" in2="blur" operator="in" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <mask id="crescentMask" maskUnits="userSpaceOnUse" x="0" y="0" width="2048" height="1680">
+      <rect width="2048" height="1680" fill="#000000"/>
+      <circle cx="900" cy="870" r="540" fill="#ffffff"/>
+      <circle cx="1150" cy="735" r="470" fill="#000000"/>
+    </mask>
+    <clipPath id="crescentClip">
+      <path d="M 900,330 A 540,540 0 1,0 1440,870 A 530,530 0 1,1 900,330 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="2048" height="1680" fill="url(#background)"/>
+  <g transform="translate(-184 -151) scale(1.18)">
+  <!-- Soft body of the moon keeps the mark readable at small sizes. -->
+  <g mask="url(#crescentMask)">
+    <circle cx="900" cy="870" r="540" fill="url(#moonBase)" opacity="0.80" filter="url(#smallGlow)"/>
+  </g>
+
+  <!-- Fine horizontal circuitry, clipped precisely to the crescent. -->
+  <g mask="url(#crescentMask)" fill="none" stroke="url(#trace)" stroke-linecap="round" filter="url(#smallGlow)">
+    <path d="M340 486 H534 L566 454 H855" stroke-width="13"/>
+    <path d="M332 534 H482 L516 567 H1005" stroke-width="10"/>
+    <path d="M320 586 H592 L626 552 H1088" stroke-width="15"/>
+    <path d="M312 644 H443 L480 681 H1138" stroke-width="9"/>
+    <path d="M302 697 H618 L650 665 H1170" stroke-width="14"/>
+    <path d="M292 754 H468 L501 787 H1202" stroke-width="10"/>
+    <path d="M283 811 H596 L633 774 H1234" stroke-width="16"/>
+    <path d="M280 870 H443 L482 909 H1260" stroke-width="10"/>
+    <path d="M288 932 H571 L611 892 H1273" stroke-width="14"/>
+    <path d="M304 993 H493 L528 1028 H1276" stroke-width="9"/>
+    <path d="M328 1051 H626 L666 1011 H1258" stroke-width="15"/>
+    <path d="M359 1110 H506 L545 1149 H1224" stroke-width="10"/>
+    <path d="M402 1164 H672 L709 1127 H1177" stroke-width="14"/>
+    <path d="M452 1212 H550 L587 1249 H1113" stroke-width="10"/>
+    <path d="M514 1254 H734 L772 1216 H1038" stroke-width="13"/>
+
+    <path d="M553 456 V516 H640 V598" stroke-width="8"/>
+    <path d="M716 408 V492 H790 V576" stroke-width="10"/>
+    <path d="M462 635 V713 H541 V802" stroke-width="8"/>
+    <path d="M686 693 V771 H768 V861" stroke-width="11"/>
+    <path d="M410 880 V951 H492 V1030" stroke-width="8"/>
+    <path d="M627 964 V1040 H714 V1124" stroke-width="10"/>
+    <path d="M524 1099 V1172 H608 V1230" stroke-width="8"/>
+  </g>
+
+  <!-- Circuit junctions and luminous digital fragments. -->
+  <g mask="url(#crescentMask)" fill="#ffffff" filter="url(#smallGlow)">
+    <circle cx="534" cy="486" r="14"/><circle cx="566" cy="454" r="10"/>
+    <circle cx="516" cy="567" r="13"/><circle cx="626" cy="552" r="11"/>
+    <circle cx="480" cy="681" r="12"/><circle cx="650" cy="665" r="14"/>
+    <circle cx="501" cy="787" r="11"/><circle cx="633" cy="774" r="14"/>
+    <circle cx="482" cy="909" r="13"/><circle cx="611" cy="892" r="11"/>
+    <circle cx="528" cy="1028" r="12"/><circle cx="666" cy="1011" r="14"/>
+    <circle cx="545" cy="1149" r="11"/><circle cx="709" cy="1127" r="13"/>
+    <circle cx="587" cy="1249" r="12"/><circle cx="772" cy="1216" r="10"/>
+    <circle cx="640" cy="516" r="11"/><circle cx="790" cy="492" r="12"/>
+    <circle cx="541" cy="713" r="10"/><circle cx="768" cy="771" r="13"/>
+    <circle cx="492" cy="951" r="11"/><circle cx="714" cy="1040" r="12"/>
+    <circle cx="608" cy="1172" r="11"/>
+    <rect x="711" y="526" width="45" height="16" rx="8"/><rect x="798" y="630" width="58" height="15" rx="7"/>
+    <rect x="717" y="824" width="48" height="16" rx="8"/><rect x="805" y="946" width="66" height="15" rx="7"/>
+    <rect x="723" y="1108" width="43" height="16" rx="8"/>
+  </g>
+
+  <!-- A crisp rim gives the icon a clear silhouette in a pitch deck. -->
+  <g mask="url(#crescentMask)" fill="none" stroke="#ffffff" stroke-opacity="0.92" stroke-width="10" filter="url(#smallGlow)">
+    <circle cx="900" cy="870" r="534"/>
+  </g>
+
+  <g fill="#d8c9ff" opacity="0.9">
+    <circle cx="364" cy="620" r="4"/><circle cx="405" cy="507" r="3"/><circle cx="352" cy="825" r="5"/>
+    <circle cx="448" cy="377" r="3"/><circle cx="316" cy="938" r="3"/><circle cx="487" cy="1310" r="4"/>
+    <circle cx="1290" cy="406" r="3"/><circle cx="1390" cy="530" r="4"/><circle cx="1375" cy="1220" r="3"/>
+  </g>
+  </g>
+</svg>

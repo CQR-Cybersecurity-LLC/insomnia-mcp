@@ -3,7 +3,7 @@
     <img src="./assets/icon-256.png" width="96" alt="Insomnia MCP Server">
   </a>
 </p>
-
+[![AllMCPs Verified](https://allmcps.com/api/badge/insomnia-mcp)](https://allmcps.com/mcp/insomnia-mcp?verify=aab8aa79-24df-4111-8054-784f3c3ff47f)
 <h1 align="center">Insomnia Offensive Security, SAST &amp; Internal Network Tunnel MCP Server</h1>
 
 <p align="center">

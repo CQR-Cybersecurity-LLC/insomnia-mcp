@@ -3,7 +3,6 @@
     <img src="./assets/icon-256.png" width="96" alt="Insomnia MCP Server">
   </a>
 </p>
-[![AllMCPs Verified](https://allmcps.com/api/badge/insomnia-mcp)](https://allmcps.com/mcp/insomnia-mcp?verify=aab8aa79-24df-4111-8054-784f3c3ff47f)
 <h1 align="center">Insomnia Offensive Security, SAST &amp; Internal Network Tunnel MCP Server</h1>
 
 <p align="center">
@@ -237,3 +236,7 @@ Insomnia MCP is built for authorized security assessments, DevSecOps pipelines, 
 - **Empirical Benchmarks:** [https://mcp.insom.ai/benchmark](https://mcp.insom.ai/benchmark)
 - **Interactive Cost Calculator:** [https://mcp.insom.ai/calculator](https://mcp.insom.ai/calculator)
 - **Security & Support:** `red@cqr.company` · [Terms](https://insom.ai/terms) · [Privacy](https://insom.ai/privacy) · [CQR Cybersecurity LLC](https://insom.ai)
+
+
+
+[![AllMCPs Verified](https://allmcps.com/api/badge/insomnia-mcp)](https://allmcps.com/mcp/insomnia-mcp?verify=aab8aa79-24df-4111-8054-784f3c3ff47f)
